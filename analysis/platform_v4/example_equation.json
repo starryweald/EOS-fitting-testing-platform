@@ -1,0 +1,15 @@
+{
+  "id": "user_vdW_example",
+  "version": "1",
+  "source": "Analytic van der Waals demonstration, not a fitted candidate",
+  "parameter_source": "a=27R^2Tc^2/(64Pc), b=RTc/(8Pc); LJ critical constants are provisional from previous report",
+  "kind": "pvt",
+  "expression": "R*T*rho/(1-b*rho)-a*rho**2",
+  "residual_expression": "-log(1-b*rho)-a*rho/(R*T)",
+  "required_parameters": [
+    "a",
+    "b"
+  ],
+  "rho_limit_parameter": "b",
+  "parameter_recipe": "vdW_critical"
+}

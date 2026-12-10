@@ -1,0 +1,21 @@
+name: Fit and replay
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  replay:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -X utf8 -B examples/check_distribution.py
+      - run: python -m pip install -r requirements.txt
+      - run: python -X utf8 -B examples/smoke.py --output run-output/demo
+      - run: python -X utf8 -B analysis/platform_v4/test_capabilities.py
+      - run: python -X utf8 -B analysis/platform_v4/engine.py analysis/platform_v4/example_caloric_vdw.json --release fit/data_expansion/releases/sound2023_v1 --fluids Water --properties speed_sound --output run-output/water

@@ -1,0 +1,19 @@
+{
+  "id": "user_helmholtz_vdW_example",
+  "version": "1",
+  "source": "Analytic van der Waals demonstration, not a fitted candidate",
+  "parameter_source": "a=27R^2Tc^2/(64Pc), b=RTc/(8Pc); LJ critical constants are provisional from previous report",
+  "kind": "helmholtz",
+  "required_parameters": [
+    "a",
+    "b"
+  ],
+  "rho_limit_parameter": "b",
+  "parameter_recipe": "vdW_critical",
+  "alpha_r": "-log(1-b*rhoc*delta)-a*rhoc*delta*tau/(R*Tc)",
+  "fluid_parameters": {
+    "LJ": {
+      "rhoc": 0.30863084368559385
+    }
+  }
+}

@@ -1,0 +1,2 @@
+* text=auto eol=lf
+fit/data_expansion/releases/** -text whitespace=cr-at-eol

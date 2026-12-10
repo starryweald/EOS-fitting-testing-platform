@@ -1,0 +1,16 @@
+{
+  "id": "caloric_vdw",
+  "kind": "pvt",
+  "version": "1",
+  "source": "Analytic vdW benchmark; evaluation example",
+  "parameter_source": "Fixed SI test constants; no fit",
+  "parameters": {"a": 0.14, "b": 0.000032},
+  "expression": "R*T*rho/(1-b*rho)-a*rho**2",
+  "residual_expression": "-log(1-b*rho)-a*rho/(R*T)",
+  "cv0_expression": "1.5*R",
+  "u0_expression": "1.5*R*T",
+  "virial_b2_expression": "b-a/(R*T)",
+  "required_parameters": ["a", "b"],
+  "rho_limit_parameter": "b",
+  "hybrid_ideal": false
+}

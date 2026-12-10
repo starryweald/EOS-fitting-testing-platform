@@ -1,0 +1,11 @@
+{
+  "id": "pressure_only_vdw",
+  "kind": "pvt",
+  "version": "1",
+  "source": "Analytic vdW benchmark",
+  "parameter_source": "Fixed SI test constants",
+  "parameters": {"a": 0.14, "b": 0.000032},
+  "expression": "R*T*rho/(1-b*rho)-a*rho**2",
+  "required_parameters": ["a", "b"],
+  "rho_limit_parameter": "b"
+}

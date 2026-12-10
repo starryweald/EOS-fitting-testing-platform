@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+run-output/
+runs/
+*.log
+.env
+fit/data_expansion/raw/
+fit/data_expansion/releases/*
+!fit/data_expansion/releases/sound2023_v1/
+fit/data_expansion/releases/sound2023_v1/*
+!fit/data_expansion/releases/sound2023_v1/fit_candidates.csv
+!fit/data_expansion/releases/sound2023_v1/manifest.json
+analysis/platform_v4/experimental_sources/
+fit/local_heos_archive/
+translation_working.json

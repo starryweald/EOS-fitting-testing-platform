@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "release_id": "sound2023_v1",
+  "accepted": 143,
+  "data_kind": "direct_experimental_measurement",
+  "outputs_sha256": {
+    "fit_candidates.csv": "3bd03463591934bcb2a1b47ee543e36af63891345edfce44ae116dc3e035e7c5"
+  },
+  "doi": "10.1007/s10765-023-03276-1",
+  "license": "CC BY 4.0"
+}
